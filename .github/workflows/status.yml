@@ -1,0 +1,34 @@
+name: 更新项目维护状态
+
+on:
+  schedule:
+    - cron: '0 0 1 * *'
+      timezone: 'Asia/Shanghai'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: readme-status
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: 检查归档状态和最近提交
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/update_status.py
+      - name: 提交状态变化
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'docs: 更新项目维护状态' -- README.md
+          git push origin HEAD:"$DEFAULT_BRANCH"
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
