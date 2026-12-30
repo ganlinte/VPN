@@ -99,6 +99,7 @@ VPN工具，代理工具，代理软件。
 |      clash-harmony       |     [Github](https://github.com/andycaihello/clash-harmony)      | 维护中 |
 | Clash-Mate-for-HarmonyOS | [Github](https://github.com/levinrinco/Clash-Mate-for-HarmonyOS) | 维护中 |
 |    FlClash-HarmonyOS     |   [Github](https://github.com/shenyingjun5/FlClash-HarmonyOS)    | 维护中 |
+| FlClash-HarmonyOS (se-planet) | [Github](https://github.com/se-planet/FlClash-HarmonyOS) | 维护中 |
 |       FlClash-ohos       |          [Github](https://github.com/tljk/FlClash-ohos)          | 维护中 |
 |   lumine-for-harmonyos   | [Github](https://github.com/SnishaperTeam/lumine-for-harmonyos)  | 维护中 |
 |           Paws           |            [Github](https://github.com/richerfu/Paws)            | 维护中 |
