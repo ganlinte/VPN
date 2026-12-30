@@ -100,6 +100,7 @@
 |      clash-harmony       |   andycaihello   |     [Github](https://github.com/andycaihello/clash-harmony)      | 维护中 |
 | Clash-Mate-for-HarmonyOS |    levinrinco    | [Github](https://github.com/levinrinco/Clash-Mate-for-HarmonyOS) | 维护中 |
 |         ClashBox         |   xiaobaigroup   |        [Github](https://github.com/xiaobaigroup/ClashBox)        | 维护中 |
+|    ClashBox-Enhanced     |     ykandbl      |      [Github](https://github.com/ykandbl/ClashBox-Enhanced)      | 维护中 |
 |    FlClash-HarmonyOS     |    se-planet     |     [Github](https://github.com/se-planet/FlClash-HarmonyOS)     | 维护中 |
 |    FlClash-HarmonyOS     |   shenyingjun5   |   [Github](https://github.com/shenyingjun5/FlClash-HarmonyOS)    | 维护中 |
 |       FlClash-ohos       |       tljk       |          [Github](https://github.com/tljk/FlClash-ohos)          | 维护中 |
